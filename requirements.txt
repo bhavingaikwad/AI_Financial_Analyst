@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-chroma
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-huggingface
+langchain-groq
+chromadb
+python-dotenv
